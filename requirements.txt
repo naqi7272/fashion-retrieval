@@ -1,0 +1,7 @@
+torch>=2.1
+transformers>=4.40
+chromadb>=0.5
+pillow
+numpy
+tqdm
+matplotlib

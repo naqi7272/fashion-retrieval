@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# data + artifacts
+data/images/
+data/*.zip
+index_store/
+eval/results/
